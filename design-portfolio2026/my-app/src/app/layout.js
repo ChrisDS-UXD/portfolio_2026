@@ -7,8 +7,8 @@ const geist = Geist({
 })
 
 export const metadata = {
-  title: "Christiaan Sanmoekmin | Design Engineer",
-  description: "a design engineer focused on UX and web interfaces.",
+  title: "Junior Software Developer (Front-end) | UX Background",
+  description: "Junior software developer with a UX background, focused on building maintainable, user-centered web applications",
 };
 
 export default function RootLayout({ children }) {
